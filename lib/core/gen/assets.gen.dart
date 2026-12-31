@@ -30,8 +30,32 @@ class $AssetsIconsGen {
   List<AssetGenImage> get values => [errorIcon, successIcon, warningIcon];
 }
 
+class $AssetsImagesGen {
+  const $AssetsImagesGen();
+
+  /// File path: assets/images/route_logo.png
+  AssetGenImage get routeLogo =>
+      const AssetGenImage('assets/images/route_logo.png');
+
+  /// File path: assets/images/splash_down_circle.png
+  AssetGenImage get splashDownCircle =>
+      const AssetGenImage('assets/images/splash_down_circle.png');
+
+  /// File path: assets/images/splash_up_circle.png
+  AssetGenImage get splashUpCircle =>
+      const AssetGenImage('assets/images/splash_up_circle.png');
+
+  /// List of all assets
+  List<AssetGenImage> get values => [
+    routeLogo,
+    splashDownCircle,
+    splashUpCircle,
+  ];
+}
+
 abstract final class Assets {
   static const $AssetsIconsGen icons = $AssetsIconsGen();
+  static const $AssetsImagesGen images = $AssetsImagesGen();
 }
 
 class AssetGenImage {
