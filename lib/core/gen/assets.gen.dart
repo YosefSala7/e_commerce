@@ -18,6 +18,12 @@ class $AssetsIconsGen {
   AssetGenImage get errorIcon =>
       const AssetGenImage('assets/icons/error_icon.png');
 
+  /// File path: assets/icons/hide.png
+  AssetGenImage get hide => const AssetGenImage('assets/icons/hide.png');
+
+  /// File path: assets/icons/show.png
+  AssetGenImage get show => const AssetGenImage('assets/icons/show.png');
+
   /// File path: assets/icons/success_icon.png
   AssetGenImage get successIcon =>
       const AssetGenImage('assets/icons/success_icon.png');
@@ -27,7 +33,13 @@ class $AssetsIconsGen {
       const AssetGenImage('assets/icons/warning_icon.png');
 
   /// List of all assets
-  List<AssetGenImage> get values => [errorIcon, successIcon, warningIcon];
+  List<AssetGenImage> get values => [
+    errorIcon,
+    hide,
+    show,
+    successIcon,
+    warningIcon,
+  ];
 }
 
 class $AssetsImagesGen {
