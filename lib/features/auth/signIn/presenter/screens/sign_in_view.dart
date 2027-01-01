@@ -1,4 +1,5 @@
 import 'package:e_commerce/core/gen/assets.gen.dart';
+import 'package:e_commerce/core/routes/app_routes.dart';
 import 'package:e_commerce/core/theme/app_colors.dart';
 import 'package:e_commerce/core/widgets/app_elevated_button.dart';
 import 'package:e_commerce/core/widgets/app_text_field.dart';
@@ -169,7 +170,10 @@ class _SignInViewState extends State<SignInView> {
                               TextSpan(
                                 recognizer: TapGestureRecognizer()
                                   ..onTap = () {
-                                    // Handle create account tap
+                                    Navigator.pushReplacementNamed(
+                                      context,
+                                      AppRoutes.signUpRoute,
+                                    );
                                   },
                                 text: "Create an account",
                                 style: textTheme.bodyMedium?.copyWith(
